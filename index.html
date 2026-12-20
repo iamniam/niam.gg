@@ -6,7 +6,6 @@ description: "niam dennegar's personal homepage. building in public."
 {% assign profile = site.data.profile %}
 <main>
   <section class="hero">
-    <h1>{{ profile.headline | escape }}</h1>
     <p class="tagline">{{ profile.tagline | escape }}</p>
   </section>
 
@@ -41,13 +40,7 @@ description: "niam dennegar's personal homepage. building in public."
       <a href="{{ profile.x | escape }}" rel="me noopener noreferrer">x</a>
       {% endif %}
     </div>
-    <div class="tip">
-      <a href="bitcoin:bc1q9jhu7wkcmg59kt56ulrxgstpzkm6np6ae3enue">☕ buy me a coffee (₿)</a>
-      <details class="tip-address-details">
-        <summary>bitcoin address (on-chain)</summary>
-        <code class="tip-address">bc1q9jhu7wkcmg59kt56ulrxgstpzkm6np6ae3enue</code>
-      </details>
-    </div>
+    {% include bitcoin-tip.html %}
   </section>
 
   <section class="section" id="notes" aria-labelledby="blog-heading">
@@ -60,8 +53,8 @@ description: "niam dennegar's personal homepage. building in public."
     </article>
     {% endfor %}
     <nav class="blog-links" aria-label="blog archives">
-      <a class="blog-more" href="{{ '/posts/' | relative_url }}">more posts</a>
-      <a class="blog-more" href="{{ '/notes/' | relative_url }}">articles</a>
+      <a class="button-link" href="{{ '/posts/' | relative_url }}">more posts</a>
+      <a class="button-link" href="{{ '/notes/' | relative_url }}">articles</a>
     </nav>
   </section>
 </main>

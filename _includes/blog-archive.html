@@ -1,6 +1,5 @@
 <main>
   <header class="archive-header">
-    <a class="back" href="{{ '/' | relative_url }}">homepage</a>
     <h1>{{ page.title | escape }}</h1>
   </header>
   {% assign years = include.entries | group_by_exp: 'post', "post.date | date: '%Y'" %}

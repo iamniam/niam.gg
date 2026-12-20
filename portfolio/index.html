@@ -1,0 +1,18 @@
+---
+layout: default
+title: portfolio
+description: "niam dennegar’s work experience."
+permalink: /portfolio/
+---
+<main class="interior">
+  <h1>portfolio</h1>
+  <div class="experience">
+    {% for role in site.data.experience %}
+    <article class="experience-row">
+      <h2>{{ role.title | escape }}</h2>
+      <p>{{ role.organization | escape }}{% if role.location %} · {{ role.location | escape }}{% endif %}</p>
+      <p class="date">{{ role.dates | escape }}</p>
+    </article>
+    {% endfor %}
+  </div>
+</main>

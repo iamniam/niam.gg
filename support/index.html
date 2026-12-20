@@ -1,0 +1,25 @@
+---
+layout: default
+title: support
+description: "support niam’s writing and independent projects."
+permalink: /support/
+---
+<main class="interior prose">
+  <h1>support</h1>
+  <p>if you’ve enjoyed my writing or something i’ve built, you can leave a tip here. thanks for reading.</p>
+  {% assign checkout_url = site.data.tips.stripe_payment_link | default: '' | strip %}
+  {% assign checkout_origin = checkout_url | slice: 0, 23 %}
+  {% if checkout_origin == 'https://buy.stripe.com/' %}
+    {% unless checkout_url contains '/test_' %}
+    <section class="section" aria-labelledby="card-tips">
+      <h2 id="card-tips">card or apple pay</h2>
+      <a class="button-link" href="{{ checkout_url | escape }}">leave a tip</a>
+      <p class="payment-note">opens stripe checkout. apple pay appears on eligible devices.</p>
+    </section>
+    {% endunless %}
+  {% endif %}
+  <section class="section bitcoin-support" aria-labelledby="bitcoin-tips">
+    <h2 id="bitcoin-tips">bitcoin</h2>
+    {% include bitcoin-tip.html %}
+  </section>
+</main>

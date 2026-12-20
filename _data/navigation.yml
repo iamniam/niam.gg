@@ -1,0 +1,10 @@
+- label: about me
+  url: /about/
+- label: more posts
+  url: /posts/
+- label: articles
+  url: /notes/
+- label: support
+  url: /support/
+- label: portfolio
+  url: /portfolio/
