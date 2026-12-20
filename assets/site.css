@@ -91,7 +91,7 @@ a:focus-visible { outline: 2px solid var(--link); outline-offset: 3px; }
 .site-menu nav a:hover, .site-menu nav a:focus-visible { background: #f5f5f5; }
 .site-menu nav a[aria-current="page"] { font-weight: bold; text-decoration: underline; }
 .hero { padding: 0 0 23px; }
-h1 {
+h1, .masthead-name {
   margin: 0;
   font-size: 28px;
   line-height: 1.25;
@@ -136,7 +136,6 @@ nav { display: flex; gap: 7px 20px; flex-wrap: wrap; }
   font-size: 13px;
 }
 .post-date { margin: 25px 0 7px; }
-.post-title { margin: 0; }
 .post-body { margin: 25px 0 65px; }
 .post-body p, .post-body ul, .post-body ol { margin: 0 0 18px; }
 .post-body img { max-width: 100%; height: auto; }
@@ -150,7 +149,7 @@ nav { display: flex; gap: 7px 20px; flex-wrap: wrap; }
   .page { padding: 18px 20px 28px; }
   .masthead-home { padding-top: 16px; }
   .hero { padding-bottom: 19px; }
-  h1 { font-size: 25px; }
+  h1, .masthead-name { font-size: 25px; }
   .footer { flex-direction: column; gap: 3px; }
 }
 @media (prefers-reduced-motion: reduce) {
@@ -173,7 +172,6 @@ nav { display: flex; gap: 7px 20px; flex-wrap: wrap; }
 }
 .button-link:visited { color: var(--text); }
 .button-link:hover { background: #f5f5f5; color: var(--link); }
-.archive-header { margin: 0 0 24px; }
 .archive-years { margin: 0 0 18px; }
 .archive-list { margin: 0; padding: 0; list-style: none; }
 .archive-list li {
@@ -199,7 +197,15 @@ nav { display: flex; gap: 7px 20px; flex-wrap: wrap; }
 
 .portfolio-links { margin-top: 12px; gap: 8px; }
 .portfolio-back { margin: 8px 0 20px; }
-.photo-category h3 { margin: 18px 0 8px; font-size: 17px; }
+.photo-collection { border-top: 1px dotted var(--rule); }
+.photo-collection summary {
+  min-height: 44px;
+  padding: 9px 0;
+  cursor: pointer;
+  font-weight: bold;
+}
+.photo-collection summary:focus-visible { outline: 2px solid var(--link); outline-offset: 3px; }
+.photo-count { color: var(--muted); font-size: 14px; font-weight: normal; }
 .photo-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));

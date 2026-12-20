@@ -4,8 +4,7 @@ title: resume
 description: "niam dennegar’s work experience."
 permalink: /portfolio/resume/
 ---
-<main class="interior">
-  <h1>resume</h1>
+<main class="interior" aria-label="{{ page.title | escape }}">
   <p class="portfolio-back"><a href="{{ '/portfolio/' | relative_url }}">back to portfolio</a></p>
   <div class="experience">
     {% for role in site.data.experience %}

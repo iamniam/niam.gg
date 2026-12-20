@@ -4,8 +4,7 @@ title: photos
 description: "selected photography from the east brunswick bear den archive."
 permalink: /portfolio/photos/
 ---
-<main class="interior">
-  <h1>photos</h1>
+<main class="interior" aria-label="{{ page.title | escape }}">
   <p class="portfolio-back"><a href="{{ '/portfolio/' | relative_url }}">back to portfolio</a></p>
   {% assign categories = site.data.portfolio_photos | group_by: 'category' %}
   {% for category in categories %}
@@ -13,14 +12,16 @@ permalink: /portfolio/photos/
     <h2 id="category-{{ category.name | slugify }}">{{ category.name | escape }}</h2>
     {% assign collections = category.items | group_by: 'collection' %}
     {% for collection in collections %}
-    <h3>{{ collection.name | escape }}</h3>
-    <div class="photo-grid">
-      {% for photo in collection.items %}
-      <a href="{{ photo.image | relative_url }}">
-        <img src="{{ photo.image | relative_url }}" alt="{{ photo.alt | escape }}" width="640" height="{{ photo.height }}" loading="lazy" decoding="async">
-      </a>
-      {% endfor %}
-    </div>
+    <details class="photo-collection"{% if forloop.first %} open{% endif %}>
+      <summary>{{ collection.name | escape }} <span class="photo-count">({{ collection.items.size }})</span></summary>
+      <div class="photo-grid">
+        {% for photo in collection.items %}
+        <a href="{{ photo.image | relative_url }}">
+          <img src="{{ photo.image | relative_url }}" alt="{{ photo.alt | escape }}" width="{{ photo.width | default: 640 }}" height="{{ photo.height }}" loading="lazy" decoding="async">
+        </a>
+        {% endfor %}
+      </div>
+    </details>
     {% endfor %}
   </section>
   {% endfor %}

@@ -28,3 +28,69 @@
   collection: track & field
   alt: an east brunswick athlete runs between two cones on the runway
   height: 427
+- image: /assets/portfolio/sports/golf/golfer-putting.jpg
+  category: sports
+  collection: golf
+  alt: a golfer putts on a green with woods behind him
+  width: 640
+  height: 427
+- image: /assets/portfolio/sports/golf/golfer-preparing-putt.jpg
+  category: sports
+  collection: golf
+  alt: a golfer bends over his putter on the green
+  width: 512
+  height: 640
+- image: /assets/portfolio/sports/softball/catcher-behind-plate.jpg
+  category: sports
+  collection: softball
+  alt: a catcher crouches behind home plate as the umpire watches
+  width: 640
+  height: 410
+- image: /assets/portfolio/sports/softball/batter-in-box.jpg
+  category: sports
+  collection: softball
+  alt: a batter in a green jersey holds her bat above her shoulder
+  width: 640
+  height: 427
+- image: /assets/portfolio/sports/softball/batter-ready.jpg
+  category: sports
+  collection: softball
+  alt: a softball player gets ready to swing on the dirt infield
+  width: 512
+  height: 640
+- image: /assets/portfolio/sports/volleyball/player-portrait.jpg
+  category: sports
+  collection: volleyball
+  alt: an east brunswick volleyball player looks toward the court
+  width: 640
+  height: 427
+- image: /assets/portfolio/sports/volleyball/player-at-net.jpg
+  category: sports
+  collection: volleyball
+  alt: a volleyball player lifts the ball near the net
+  width: 640
+  height: 427
+- image: /assets/portfolio/sports/volleyball/player-with-ball.jpg
+  category: sports
+  collection: volleyball
+  alt: an east brunswick volleyball player holds the ball before a serve
+  width: 594
+  height: 326
+- image: /assets/portfolio/performing-arts/marching-band/woodwinds-on-field.jpg
+  category: performing arts
+  collection: marching band
+  alt: marching band members play woodwind instruments on a football field
+  width: 640
+  height: 427
+- image: /assets/portfolio/performing-arts/marching-band/brass-on-field.jpg
+  category: performing arts
+  collection: marching band
+  alt: marching band brass players perform in formation on the field
+  width: 600
+  height: 333
+- image: /assets/portfolio/performing-arts/marching-band/percussion-on-field.jpg
+  category: performing arts
+  collection: marching band
+  alt: a marching band percussionist plays beside a large bass drum
+  width: 640
+  height: 427
