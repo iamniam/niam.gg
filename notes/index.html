@@ -1,12 +1,14 @@
 ---
 layout: default
-title: blog archive
+title: articles
 description: "every post on niam.gg, grouped by year."
 permalink: /notes/
 ---
 <main>
-  <a class="back" href="{{ '/' | relative_url }}">homepage</a>
-  <h1 class="archive-title">all posts</h1>
+  <header class="archive-header">
+    <a class="back" href="{{ '/' | relative_url }}">homepage</a>
+    <h1>articles</h1>
+  </header>
   {% assign years = site.posts | group_by_exp: 'post', "post.date | date: '%Y'" %}
   {% if years.size > 1 %}
   <nav class="archive-years" aria-label="jump to a year">
