@@ -11,6 +11,8 @@ permalink: /policy/east-brunswick/transportation/
 
 growing up in east brunswick, i knew where things were along route 18. i want people to be able to get between them on foot or by bike. a sidewalk that stops at a driveway or a bike lane that drops at the intersection leaves the hardest part of the trip unresolved.
 
+[read the connected streets ordinance and companion resolution](/policy/bikeways/east-brunswick/)
+
 ## a township complete streets retrofit ordinance
 
 the township should apply [new jersey’s complete streets design guidance](https://njdotlocalhub.nj.gov/wp-content/uploads/2024/07/njcs-complete-streets-design-guide.pdf) to roads it controls and use agreements for roads owned by the county or state. [njdot’s route 18 project materials](https://www.nj.gov/transportation/commuter/roads/Route18EastBrunswickDrainageandPavementRehabilitation/) establish the state’s role on the highway itself. confirm ownership for each side street and intersection before assigning a project.

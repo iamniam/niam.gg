@@ -11,6 +11,7 @@ i want to follow a route from my front door through the hardest intersection, lo
 
 - [dallas · bicycle network and neighborhood improvements](/policy/bikeways/dallas/) — chapter 43 amendments, access, construction and appeals.
 - [texas · safe connections act](/policy/bikeways/texas/) — municipal authority, funding, driveway duties and liability.
+- [east brunswick · connected streets ordinance](/policy/bikeways/east-brunswick/) — chapter 189, traffic orders, state highway approvals and a tices lane resolution.
 
 ## how to read these drafts
 
