@@ -1,0 +1,13 @@
+<main class="interior prose" aria-label="{{ page.title | escape }}">
+  <p><a href="{{ '/policy/' | relative_url }}">all policy agendas</a></p>
+  <p>{{ page.intro | escape }}</p>
+  {% assign issues = site.pages | where: "policy_city", page.city_name | sort: "policy_order" %}
+  <ul class="policy-issues">
+    {% for issue in issues %}
+    <li>
+      <strong><a href="{{ issue.url | relative_url }}">{{ issue.title | escape }}</a></strong>
+      <p>{{ issue.description | escape }}</p>
+    </li>
+    {% endfor %}
+  </ul>
+</main>

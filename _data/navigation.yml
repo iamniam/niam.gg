@@ -4,6 +4,8 @@
   url: /posts/
 - label: articles
   url: /notes/
+- label: policy
+  url: /policy/
 - label: support
   url: /support/
 - label: portfolio

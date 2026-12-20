@@ -1,0 +1,29 @@
+---
+layout: policy
+title: transportation
+description: "build streets people can cross, walk, and bike on"
+policy_city: dallas
+policy_order: 2
+agenda_url: /policy/dallas/
+permalink: /policy/dallas/transportation/
+---
+
+i want a child to be able to cross the street and someone on an e-bike to be able to reach a station and lock up. that takes a connected network, safe intersections, and a maintenance budget. the streets should work for deliveries, emergency response, and people who drive too.
+
+## a bicycle network and complete streets ordinance
+
+the public works department should have a duty to build the [dallas bike plan](https://www.dallascityhall.com/departments/transportation/bikeway/Pages/Bike-Plan-Update.aspx) into reconstruction projects. the ordinance should say what happens when a design falls short and who has to explain that decision.
+
+1. **build the network when the street is rebuilt.** require reconstruction on mapped city bikeways to deliver the planned bicycle facility and continuous, accessible sidewalks. on busy routes, separate people walking and biking from each other and from moving traffic. carry paths across driveways where engineering permits, preserve reasonable property access, and phase construction around storefronts and loading.
+2. **make exceptions measurable.** before bid, publish the available right-of-way, alternatives considered and the reason for any departure. where the planned design cannot fit, require the best safe design that does fit and identify a funded or scheduled parallel connection. prioritize gaps on the [vision zero high-injury network](https://dallascityhall.com/departments/transportation/Pages/visionzeroplans.aspx). use [federal highway administration safety countermeasures](https://highways.dot.gov/safety/proven-safety-countermeasures) to select treatments such as visibility upgrades, pedestrian head starts and road diets where the corridor analysis supports them.
+3. **start with measures the city can adopt.** screen eligible two-lane, undivided streets for 25 mph limits under [texas transportation code § 545.356](https://tcss.legis.texas.gov/resources/TN/htm/TN.545.htm#545.356), adopt limits on named segments after the required findings, post signs and file the statutory report. pair limits with designs that slow traffic in practice. follow the [texas traffic-control manual](https://www.txdot.gov/business/resources/traffic-design-standards/tmutcd.html) and secure [txdot approvals on state-system roads](https://www.txdot.gov/manuals/tpd/lgp/project_closeout_and_maintenance/maintenance-i1000664/municipalities-i1000679.html).
+
+4. **let neighbors improve their streets under objective rules.** publish preapproved designs for benches, trees, shade and bike racks. allow low-risk improvements through a simple registration process, with clear access and maintenance standards. keep traffic-control devices and work in travel lanes under public authority.
+
+## build a network that works after opening day
+
+fund sweeping, repairs, wheelchair-accessible work-zone detours, secure parking that fits cargo bikes and e-bikes, and replacements for broken separators. begin the metro bikeway express on the east side of the region, using agreements with neighboring cities to close real gaps in trips to work, schools and transit. publish maps of connected routes and outstanding gaps, before-and-after speeds, injury counts, and repair times. budget for implementation and maintenance together.
+
+## draft provision
+
+> before advertising a reconstruction project on the adopted bicycle network for bid, the director shall certify conformity with the adopted facility and sidewalk standards or publish a written exception identifying the constraint, feasible alternatives, and the proposed schedule for closing any resulting network gap.
