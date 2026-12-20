@@ -3,6 +3,7 @@ layout: policy
 title: transportation
 description: "build streets people can cross, walk, and bike on"
 policy_city: dallas
+action: "first vote · attach a network standard and a public exception process to street reconstruction"
 policy_order: 2
 agenda_url: /policy/dallas/
 permalink: /policy/dallas/transportation/
@@ -23,6 +24,30 @@ the public works department should have a duty to build the [dallas bike plan](h
 ## build a network that works after opening day
 
 fund sweeping, repairs, wheelchair-accessible work-zone detours, secure parking that fits cargo bikes and e-bikes, and replacements for broken separators. begin the metro bikeway express on the east side of the region, using agreements with neighboring cities to close real gaps in trips to work, schools and transit. publish maps of connected routes and outstanding gaps, before-and-after speeds, injury counts, and repair times. budget for implementation and maintenance together.
+
+## which streets go first?
+
+[dallas’s high injury network](https://dallascityhall.com/departments/transportation/Pages/visionzerodata.aspx) identifies 7 percent of roads accounting for 62 percent of crashes that caused death or severe injury. that’s a powerful starting point for spending the next dollar. it also misses something. a road can look quiet in a bicycle crash database because almost nobody is willing to ride on it.
+
+rank streets by severe injuries, then check whether each proposed change closes a gap between homes and a school, a job center or a station. walk the highest-ranked intersections after dark with people who use mobility devices. record turning speeds, the distance across moving lanes and the wait between opportunities to cross. publish the raw counts and the years they cover alongside the ranking.
+
+## the driveway is part of the sidewalk
+
+on a commercial block, keep the walking surface continuous across minor driveways wherever grades and drainage allow. bring the car up to the crossing slowly. keep sight lines clear at the corner. at a busy entrance, try a setback that gives a driver room to finish turning before crossing the cycle track. check the design with the vehicles that actually use the site.
+
+at a signal, a [leading pedestrian interval](https://highways.dot.gov/safety/proven-safety-countermeasures/leading-pedestrian-interval) can give people a three- to seven-second head start. if a heavy turn still puts people in conflict, evaluate a separate turn phase. record the delay for the person waiting to cross, the bus at the light and the driver trying to turn. a protected phase that leaves people waiting through several cycles deserves another look.
+
+## what d-mbx 1 would mean
+
+i want metro bikeway express to do something interstate numbers do well. you should be able to follow a route through several cities without learning a new set of local trail names at every boundary. i’d begin with an east dallas connection toward the next city, then extend the system west. d-mbx 1 is a proposed designation. its alignment should be earned on the ground.
+
+use the regional planning council’s [veloweb work](https://www.nctcog.org/trans/plan/lumo/bikeped/veloweb/southern-dallas-county-regional-veloweb-alignment) as a precedent for getting multiple governments to the table. compare a direct protected route with a quieter parallel one. ride both at commuting hours. publish distance, time stopped, unprotected turns, grades and closures. sign the route once every gap has a usable connection and every segment has a maintenance owner.
+
+## the locker test
+
+my e-bike didn’t fit in the dart locker i tried. for the next procurement, bring a step-through e-bike with a rear basket, a long cargo bike and an adaptive tricycle to the demonstration. can someone roll in without lifting the bike, lock the frame and get out without moving somebody else’s bike? publish clear door widths and usable lengths. reserve some ground-level spaces for oversized cycles and provide a way to get help if the lock fails.
+
+i’d pay for dependable access and theft-resistant enclosures first. price charging separately with the facility operator and fire authority. track failed entries, occupancy by time of day, theft reports and the time it takes to repair a door.
 
 ## draft provision
 
