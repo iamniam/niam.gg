@@ -1,15 +1,25 @@
 ---
 layout: policy
 title: foster care
-description: "help kinship families and keep housing within reach"
+description: "who answers when a referral goes nowhere?"
 policy_city: east brunswick
-action: "working proposal · connect families to existing assistance and fund gaps before benefits arrive"
+action: "working proposal · hold providers accountable and keep care going through a handoff"
 policy_order: 4
 agenda_url: /policy/east-brunswick/
 permalink: /policy/east-brunswick/foster-care/
 ---
 
 a child who can safely stay with relatives or trusted adults should be able to keep those relationships. young people leaving care should have someone to help them get to a stable home, school or work. the township can make local services easier to reach, while statewide eligibility and child protection remain state responsibilities.
+
+## contracting
+
+[child protection and permanency](https://www.nj.gov/dcf/divisions-offices/dcpp/) is the state child welfare agency. the department also [contracts with community organizations](https://www.nj.gov/dcf/providers/contracting/manuals/). i’d use those contracts to close a familiar gap. a caseworker sends a referral, a provider has no opening and a family waits while each office believes the other owns the problem.
+
+> each covered provider shall record receipt, acceptance or refusal, the earliest available service date and the reason for any refusal in the department’s secure system. the department shall assign unresolved referrals to a named public supervisor after two business days. urgent safety concerns shall be escalated immediately. a referral may be marked served only upon confirmation of service.
+
+i’d ask the state to pilot those terms in middlesex county at renewal, pay for intake capacity and audit a sample of referrals marked closed. allow the family to correct the record privately. the township liaison could help someone reach the state reviewer with consent. the township would receive only aggregate statistics. if refusals cluster around expensive services, audit the rate and waiting list before rewarding the lowest bidder.
+
+[read my case on privatization and the seven-part model act](/policy/foster-care/)
 
 ## a local agreement and a state bill
 

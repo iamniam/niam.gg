@@ -1,15 +1,27 @@
 ---
 layout: policy
 title: foster care
-description: "support kinship families and young people leaving care"
+description: "who takes over when a foster care contractor leaves?"
 policy_city: dallas
-action: "working proposal · fund immediate kinship expenses and follow each housing referral through move-in"
+action: "working proposal · hold providers accountable and keep care going through a handoff"
 policy_order: 4
 agenda_url: /policy/dallas/
 permalink: /policy/dallas/foster-care/
 ---
 
 every child deserves a safe, stable place to live. when a child cannot safely stay at home, relatives and other trusted adults should have a fair chance to care for them, with real help paying for it. young people leaving care deserve a plan they can use and a person they can call.
+
+## contracting
+
+the [texas region 3e transition notice](https://dfps.texas.gov/CBC/community-areas/region-3e/faq/) directs dallas county to texas family care network effective november 1, 2026. the [regional timeline](https://www.dfps.texas.gov/CBC/community-areas/region-3E.asp) records receivership and notice of termination earlier that year. those events make continuity a real local question. they don’t establish that every contracted service fails.
+
+[family code chapter 264](https://tcss.legis.texas.gov/resources/FA/htm/FA.264.htm#264.154) already addresses contractor qualifications and corporate disclosure, performance review, continuing department duties, confidentiality, early termination and contingency plans. i’d ask the legislature to add a drill to § 264.166 and put the result into the performance review under § 264.162.
+
+> the department shall conduct an annual transfer exercise for each catchment area using synthetic records. it shall verify caregiver payment continuity, assignment of pending visits, emergency contact access and transfer of court deadlines. within 30 days it shall publish a de-identified result, each failed control, the responsible official and a retest date.
+
+for dallas i’d ask for the number of families who had to submit the same paperwork twice, missed visits during transfer and overdue payments before and after the change. fund state backup staff and secure data transfer separately from the new provider’s fee.
+
+[read my case on privatization and the seven-part model act](/policy/foster-care/)
 
 ## a texas kinship and transition bill
 
