@@ -5,7 +5,6 @@ description: "selected photography from the east brunswick bear den archive."
 permalink: /portfolio/photos/
 ---
 <main class="interior" aria-label="{{ page.title | escape }}">
-  <p class="portfolio-back"><a href="{{ '/portfolio/' | relative_url }}">back to portfolio</a></p>
   {% assign categories = site.data.portfolio_photos | group_by: 'category' %}
   {% for category in categories %}
   <section class="section photo-category" aria-labelledby="category-{{ category.name | slugify }}">

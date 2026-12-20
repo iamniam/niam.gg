@@ -196,7 +196,6 @@ nav { display: flex; gap: 7px 20px; flex-wrap: wrap; }
 .experience-row p { margin: 0; color: var(--muted); }
 
 .portfolio-links { margin-top: 12px; gap: 8px; }
-.portfolio-back { margin: 8px 0 20px; }
 .photo-collection { border-top: 1px dotted var(--rule); }
 .photo-collection summary {
   min-height: 44px;
