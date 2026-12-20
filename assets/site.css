@@ -1,4 +1,4 @@
-/* niam.gg — classic, plain HTML homepage. No frameworks, scripts, or trackers. */
+/* niam.gg — classic, plain HTML homepage. No frameworks or trackers. */
 :root {
   color-scheme: light;
   --background: #ffffff;
@@ -112,4 +112,36 @@ nav { display: flex; gap: 7px 20px; flex-wrap: wrap; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
+}
+
+.blog-navigation, .blog-pager {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 7px 12px;
+}
+.blog-navigation { margin-top: 5px; }
+.blog-pager[hidden] { display: none; }
+.blog-pager button {
+  min-height: 34px;
+  padding: 3px 10px;
+  border: 1px solid var(--rule);
+  border-radius: 3px;
+  background: var(--background);
+  color: var(--link);
+  font: inherit;
+  cursor: pointer;
+}
+.blog-pager button:hover:not([aria-disabled="true"]) { border-color: var(--muted); }
+.blog-pager button:focus-visible { outline: 2px solid var(--link); outline-offset: 3px; }
+.blog-pager button[aria-disabled="true"] { color: var(--muted); cursor: default; }
+.blog-range { color: var(--muted); font-size: 14px; }
+.archive-title { margin: 23px 0 0; }
+.archive-years { margin: 12px 0 16px; }
+.archive-list { margin: 0; padding: 0; list-style: none; }
+.archive-list li {
+  display: grid;
+  grid-template-columns: 4.8rem 1fr;
+  gap: 9px;
+  padding: 5px 0;
 }

@@ -50,14 +50,28 @@ description: "niam dennegar's personal homepage. building in public."
     </div>
   </section>
 
-  <section class="section" id="notes">
-    <h2>blog</h2>
-    {% for post in site.posts limit: 10 %}
-    <article class="note">
-      <time class="date" datetime="{{ post.date | date: '%Y-%m-%d' }}">{{ post.date | date: '%b %-d, %Y' | downcase }}</time>
-      <h3><a href="{{ post.url | remove_first: '/' }}">{{ post.title | escape }}</a></h3>
-      <p>{{ post.excerpt | strip_html | normalize_whitespace | truncate: 180 | escape }}</p>
-    </article>
-    {% endfor %}
+  <section class="section" id="notes" aria-labelledby="blog-heading"
+    data-posts-url="{{ '/notes/index.json' | relative_url }}" data-post-count="{{ site.posts.size }}">
+    <h2 id="blog-heading">blog</h2>
+    <div id="blog-posts">
+      {% for post in site.posts limit: 3 %}
+      <article class="note">
+        <time class="date" datetime="{{ post.date | date: '%Y-%m-%d' }}">{{ post.date | date: '%b %-d, %Y' | downcase }}</time>
+        <h3><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h3>
+        <p>{{ post.excerpt | strip_html | normalize_whitespace | truncate: 180 | escape }}</p>
+      </article>
+      {% endfor %}
+    </div>
+    <div class="blog-navigation">
+      <div id="blog-pager" class="blog-pager" role="group" aria-label="browse blog posts" hidden>
+        <button type="button" id="blog-newer" aria-controls="blog-posts" aria-disabled="true">newer</button>
+        <button type="button" id="blog-older" aria-controls="blog-posts">older</button>
+      </div>
+      <a href="{{ '/notes/' | relative_url }}">all posts</a>
+      <span class="blog-range" id="blog-range" role="status"></span>
+    </div>
   </section>
 </main>
+{% if site.posts.size > 3 %}
+<script src="{{ '/assets/blog-pager.js' | relative_url }}" defer></script>
+{% endif %}
