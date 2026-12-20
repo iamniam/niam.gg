@@ -2,8 +2,11 @@
 layout: default
 ---
 <main>
-  <article aria-label="{{ page.title | escape }}">
+  <article{% if page.entry_type == "article" %} aria-labelledby="article-title"{% else %} aria-label="{{ page.title | escape }}"{% endif %}>
     <p class="date post-date"><time datetime="{{ page.date | date: '%Y-%m-%d' }}">{{ page.date | date: '%b %-d, %Y' | downcase }}</time></p>
+    {% if page.entry_type == "article" %}
+    <h1 id="article-title">{{ page.title | escape }}</h1>
+    {% endif %}
     <div class="post-body">{{ content }}</div>
   </article>
 </main>
