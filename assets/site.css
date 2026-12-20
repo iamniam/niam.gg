@@ -259,7 +259,7 @@ nav { display: flex; gap: 7px 20px; flex-wrap: wrap; }
 .positions .byline { color: var(--muted); margin-bottom: .7rem; }
 .position-nav, .position-links { align-items: center; gap: .5rem 1.25rem; }
 .position-nav { margin-bottom: 1.6rem; }
-.position-nav [aria-current] { font-weight: 700; color: var(--ink); text-decoration: none; }
+.position-nav [aria-current] { font-weight: 700; }
 .position-links { margin: 1.2rem 0; }
 .position-links a { padding: .45rem 0; }
 .positions .contents, .positions blockquote {
@@ -275,7 +275,6 @@ nav { display: flex; gap: 7px 20px; flex-wrap: wrap; }
 .chapter h2 { margin-top: 1rem; }
 .positions .policy-issues li { padding: 1.1rem 0; }
 .positions .policy-issues p { margin: .4rem 0 0; }
-.positions :is(h1, h2, h3) a, .positions .policy-issues strong a { color: var(--ink); }
 .positions .closing { margin-top: 2rem; border-top: 1px solid var(--rule); padding-top: 1rem; }
 @media print {
   .positions nav, .positions .contents, .site-menu { display: none; }
