@@ -1,24 +1,30 @@
 - image: /assets/portfolio/lacrosse-run.jpg
-  source: https://www.instagram.com/ebbdaav/p/BkETRVHlaZZ/
+  category: sports
+  collection: lacrosse
   alt: an east brunswick lacrosse player runs across the field with his stick
   height: 427
 - image: /assets/portfolio/lacrosse-faceoff.jpg
-  source: https://www.instagram.com/ebbdaav/p/BkETKdSlHm8/
+  category: sports
+  collection: lacrosse
   alt: two lacrosse players crouch for a faceoff as the referee watches
   height: 427
 - image: /assets/portfolio/lacrosse-portrait.jpg
-  source: https://www.instagram.com/ebbdaav/p/BkETF-1F0k3/
+  category: sports
+  collection: lacrosse
   alt: an east brunswick lacrosse player poses with three people beside the field
   height: 436
 - image: /assets/portfolio/track-pole-vault.jpg
-  source: https://www.instagram.com/ebbdaav/p/BixPjOSFsu6/
+  category: sports
+  collection: track & field
   alt: a pole vaulter carries his pole beside the track
   height: 427
 - image: /assets/portfolio/track-hurdles.jpg
-  source: https://www.instagram.com/ebbdaav/p/BixO8PYF-rJ/
+  category: sports
+  collection: track & field
   alt: a runner clears an east brunswick hurdle in front of the bleachers
   height: 432
 - image: /assets/portfolio/track-runway.jpg
-  source: https://www.instagram.com/ebbdaav/p/BixOFUnF3jS/
+  category: sports
+  collection: track & field
   alt: an east brunswick athlete runs between two cones on the runway
   height: 427

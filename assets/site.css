@@ -199,11 +199,12 @@ nav { display: flex; gap: 7px 20px; flex-wrap: wrap; }
 
 .portfolio-links { margin-top: 12px; gap: 8px; }
 .portfolio-back { margin: 8px 0 20px; }
+.photo-category h3 { margin: 18px 0 8px; font-size: 17px; }
 .photo-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 12px;
-  margin: 16px 0;
+  margin: 0 0 21px;
 }
 .photo-grid a { display: block; }
 .photo-grid img { display: block; width: 100%; height: auto; }

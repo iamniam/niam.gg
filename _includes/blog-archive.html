@@ -1,7 +1,9 @@
-<main>
+<main{% if include.hide_title %} aria-label="{{ page.title | escape }}"{% endif %}>
+  {% unless include.hide_title %}
   <header class="archive-header">
     <h1>{{ page.title | escape }}</h1>
   </header>
+  {% endunless %}
   {% assign years = include.entries | group_by_exp: 'post', "post.date | date: '%Y'" %}
   {% if years.size > 1 %}
   <nav class="archive-years" aria-label="jump to a year">
