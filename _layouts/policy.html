@@ -5,23 +5,7 @@ layout: default
   {% include position-nav.html %}
   <p class="byline">{{ page.policy_city }} / {{ page.title }}{% if page.title == 'foster care' %} · working proposal{% endif %}</p>
   <h1>{{ page.description | escape }}</h1>
-  {% assign sections = content | split: '<h2 id="' %}
-  {% assign intro = sections.first %}
-  {{ intro }}
-  {% if sections.size > 1 %}
-  <nav class="contents" aria-label="on this page">
-    <div>
-      <strong>on this page</strong>
-      <ol>
-        {% for section in sections offset:1 %}
-          {% assign heading = section | split: '</h2>' | first | split: '">' %}
-          <li><a href="#{{ heading.first }}">{{ heading.last | strip_html }}</a></li>
-        {% endfor %}
-      </ol>
-    </div>
-  </nav>
-  {% endif %}
-  {{ content | remove_first: intro }}
+  {% include policy-reader.html %}
   <nav class="position-links closing" aria-label="related positions">
     <a href="{{ page.agenda_url | relative_url }}">all {{ page.policy_city }} plans</a>
     {% assign related = site.pages | where: "layout", "policy" | where: "title", page.title %}
