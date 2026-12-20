@@ -1,2 +1,0 @@
-# Use a live Stripe Payment Link with “Customers choose what to pay” for tips.
-stripe_payment_link: ""

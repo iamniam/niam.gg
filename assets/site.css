@@ -191,7 +191,6 @@ nav { display: flex; gap: 7px 20px; flex-wrap: wrap; }
 .prose > p { margin: 0 0 18px; }
 .prose > h2 { margin: 25px 0 10px; font-size: 20px; }
 .bitcoin-support .tip { margin-top: 0; }
-.section .payment-note { margin-top: 8px; color: var(--muted); font-size: 14px; }
 .experience { margin-top: 15px; }
 .experience-row { padding: 13px 0; border-bottom: 1px dotted var(--rule); }
 .experience-row:last-child { border-bottom: 0; }
