@@ -114,6 +114,7 @@ nav { display: flex; gap: 7px 20px; flex-wrap: wrap; }
   html { scroll-behavior: auto; }
 }
 
+.blog-links { gap: 8px; }
 .blog-more {
   display: inline-flex;
   align-items: center;

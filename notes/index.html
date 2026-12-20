@@ -1,33 +1,8 @@
 ---
 layout: default
 title: articles
-description: "every post on niam.gg, grouped by year."
+description: "long-form articles on niam.gg, grouped by year."
 permalink: /notes/
 ---
-<main>
-  <header class="archive-header">
-    <a class="back" href="{{ '/' | relative_url }}">homepage</a>
-    <h1>articles</h1>
-  </header>
-  {% assign years = site.posts | group_by_exp: 'post', "post.date | date: '%Y'" %}
-  {% if years.size > 1 %}
-  <nav class="archive-years" aria-label="jump to a year">
-    {% for year in years %}
-    <a href="#year-{{ year.name }}">{{ year.name }}</a>
-    {% endfor %}
-  </nav>
-  {% endif %}
-  {% for year in years %}
-  <section class="section" id="year-{{ year.name }}" aria-labelledby="heading-{{ year.name }}">
-    <h2 id="heading-{{ year.name }}">{{ year.name }}</h2>
-    <ul class="archive-list">
-      {% for post in year.items %}
-      <li>
-        <time class="date" datetime="{{ post.date | date: '%Y-%m-%d' }}">{{ post.date | date: '%b %-d' | downcase }}</time>
-        <a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a>
-      </li>
-      {% endfor %}
-    </ul>
-  </section>
-  {% endfor %}
-</main>
+{% assign entries = site.posts | where: 'entry_type', 'article' %}
+{% include blog-archive.html entries=entries %}

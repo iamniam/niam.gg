@@ -1,4 +1,5 @@
 ---
+entry_type: article
 title: "what if east brunswick’s next chapter were built on its parking lots?"
 date: 2026-11-25
 published: true

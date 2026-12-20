@@ -1,0 +1,8 @@
+---
+layout: default
+title: more posts
+description: "short posts and updates on niam.gg, grouped by year."
+permalink: /posts/
+---
+{% assign entries = site.posts | where_exp: 'post', "post.entry_type != 'article'" %}
+{% include blog-archive.html entries=entries %}

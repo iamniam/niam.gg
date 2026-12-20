@@ -1,4 +1,5 @@
 ---
+entry_type: post
 title: wow it’s out
 date: 2026-10-11
 published: true

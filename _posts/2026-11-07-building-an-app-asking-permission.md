@@ -1,4 +1,5 @@
 ---
+entry_type: article
 title: "i’m building an app. why does that feel like asking permission?"
 date: 2026-11-07 12:00:00 -0600
 ---

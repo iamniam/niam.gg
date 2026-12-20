@@ -1,4 +1,5 @@
 ---
+entry_type: article
 title: "east brunswick should build the golden triangle it promised"
 date: 2026-12-19
 published: true
