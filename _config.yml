@@ -14,3 +14,4 @@ defaults:
 exclude:
   - README.md
   - .pages.yml
+  - AGENTS.md

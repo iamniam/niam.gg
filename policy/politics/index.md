@@ -15,7 +15,7 @@ the strongest case against my view is that success can buy control over the very
 
 my first questions would be how hard it is to switch, what it costs a new entrant to reach buyers and whether the same conduct would work without control of distribution. i’d start with portable data, clear rules, an appeal and a real path to another distributor. if the harm survives those remedies, i’d consider stronger separation of the marketplace from the businesses it ranks.
 
-i share the instinct in [bonnell’s argument for regulated capitalism](https://github.com/destinygg/destinypositions/blob/main/docs/politics.md) that wealth creation and redistribution belong in the same discussion. i also care about how the bargaining worked before the tax bill arrived.
+i want an economy that rewards people for building something valuable. i also want a share of that wealth to pay for a decent life when somebody gets sick or loses a job. before we even get to taxes, though, i want to know who had a say in setting the wage.
 
 ## work and the safety net
 

@@ -5,7 +5,7 @@ section: "children & families · working position"
 permalink: /policy/foster-care/
 ---
 
-i love *the fosters* and *good trouble*. the storyline that stuck with me was callie having to look past the promise of foster care reform and ask who would get paid under the bill. i keep thinking about the difference between a young person being invited to endorse a policy and that same young person having enough power to challenge it.
+if a teenager tells a caseworker they’re afraid to go home tonight, who can get them somewhere safe before bedtime? that’s the first question i’d ask before voting on a foster care contract. then i’d ask what happens if the person they’re afraid of works for the very agency that receives the complaint.
 
 my starting position is that the state should keep the power to investigate, the capacity to step in and the duty to answer for every child. i’d let independent organizations compete to provide services when families benefit. i’d oppose any arrangement that makes a child’s access to protection depend on the financial health or goodwill of a contractor.
 

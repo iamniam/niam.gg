@@ -9,7 +9,7 @@ a friend asks you to keep a promise. breaking it would save five other people a 
 
 ## what exactly are we arguing about?
 
-one distinction i borrow from [steven bonnell’s philosophy notes](https://github.com/destinygg/destinypositions/blob/main/docs/philosophy.md) is the difference between a disagreement over values and a disagreement over how the world works. i’d add a third question. who gets the authority to act if we’re right?
+i try to sort out three questions before i argue for a law. what do we owe each other? what would actually happen if we passed it? who should have the power to carry it out?
 
 take foster care. two people can agree that siblings should stay together when it’s safe. they can disagree about whether a private agency finds homes for them faster. that’s a question about evidence. if one person would split them up to save money and another considers that cost unacceptable, we have a moral dispute. even if we agree about both, we still need to decide who can move a child, who hears an appeal and how quickly.
 

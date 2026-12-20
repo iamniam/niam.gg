@@ -15,7 +15,7 @@ i want to follow a route from my front door through the hardest intersection, lo
 
 ## how to read these drafts
 
-the [crow design manual’s public contents](https://crowplatform.com/product/design-manual-for-bicycle-traffic/) supply the organizing questions. the legislation uses original local rules, public engineering guidance and a working conflict review. proposed dimensions are policy choices. full-text comparison with the manual and final legal and engineering review are pending.
+i’ve proposed specific widths, deadlines and responsibilities so anyone can challenge the details. the numbers are my proposed local standards. each jurisdiction still needs to complete its legal and engineering review.
 
 a proposal can direct a city engineer to prepare a protected crossing without giving the city the power to change a state highway. each sponsor must identify the owner, technical approvals, cost and maintenance obligation. before adoption, file dated maps, standard drawings and the technical schedule with the clerk. changes to this website have no legal effect.
 

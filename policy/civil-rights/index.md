@@ -1,15 +1,15 @@
 ---
 layout: brief
-title: "the trouble with a right you can’t use"
+title: "civil rights at work and in school"
 section: "civil rights · working arguments"
 permalink: /policy/civil-rights/
 ---
 
-in february 2019 i started [a thread about good trouble and attn’s “the trouble with” series](https://x.com/yoitsniam/status/1095145439979102208). here’s what i’d put to a vote after revisiting those conversations. the examples below are my arguments. the videos are a starting point for the questions.
+i’d judge a workplace by what happens to a person’s hours, pay and chances of promotion after they speak up. i’d ask the same question about a student’s place in a class or on a team. here’s how i’d put those protections into practice.
 
 ## transgender discrimination
 
-in [this conversation with tommy martinez and hailie sahar](https://www.youtube.com/watch?v=BTNQm08d5VI), the subject is discrimination against transgender people. the question i’d put to an employer is simple. if an employee meets every requirement of a job on friday, what job qualification disappears when they come out on monday?
+the question i’d put to an employer is simple. if an employee meets every requirement of a job on friday, what job qualification disappears when they come out on monday?
 
 in [bostock v. clayton county](https://www.supremecourt.gov/opinions/19pdf/17-1618_hfci.pdf), the supreme court held that firing someone simply for being gay or transgender violates title vii. the decision concerns employment. it would be a mistake to cite it as settling every dispute involving sex and gender.
 
@@ -17,13 +17,13 @@ i’d ask public employers to define job requirements before interviews, documen
 
 ## bisexuality and evidence
 
-[sherry cola and tommy martinez discussed assumptions about bisexuality](https://www.youtube.com/watch?v=cK7yuKsP_5A). the assumption i’d challenge is that observing someone’s current partner tells you their entire orientation. one observation about a relationship can’t establish the full range of someone’s attractions.
+the assumption i’d challenge is that observing someone’s current partner tells you their entire orientation. one observation about a relationship can’t establish the full range of someone’s attractions.
 
 there’s a policy consequence. a school or agency trying to find out whether people experience harassment should allow voluntary self-description and a genuine option to skip the question. keep the survey apart from decisions about services. suppress small cells and combinations that identify somebody. if you can’t explain how collecting a detail will improve the response, leave it off the form.
 
 ## workplace harassment
 
-[maia mitchell and molly mccook’s episode](https://www.youtube.com/watch?v=TQOkNVPLook) raises the problem of reporting harassment. suppose the person who writes the schedule is also the person you need to report. even a perfectly written handbook can leave you calculating how many shifts you can afford to lose.
+suppose the person who writes the schedule is also the person you need to report. even a perfectly written handbook can leave you calculating how many shifts you can afford to lose.
 
 i’d require public agencies to offer a reporting channel outside the supervisory chain. preserve schedules and messages, assign an investigator without a personal stake and offer both parties a chance to respond to the evidence. protective measures should avoid taking hours or pay from the person who came forward. explain the limits of confidentiality up front.
 
