@@ -11,6 +11,8 @@ permalink: /policy/dallas/transportation/
 
 i want a child to be able to cross the street and someone on an e-bike to be able to reach a station and lock up. that takes a connected network, safe intersections, and a maintenance budget. the streets should work for deliveries, emergency response, and people who drive too.
 
+[read the proposed chapter 43 amendments](/policy/bikeways/dallas/) · [texas companion bill](/policy/bikeways/texas/)
+
 ## a bicycle network and complete streets ordinance
 
 the public works department should have a duty to build the [dallas bike plan](https://www.dallascityhall.com/departments/transportation/bikeway/Pages/Bike-Plan-Update.aspx) into reconstruction projects. the ordinance should say what happens when a design falls short and who has to explain that decision.
