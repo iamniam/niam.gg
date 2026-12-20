@@ -9,7 +9,7 @@ when i picture the first project, i’m standing on tices lane trying to get fro
 
 this is a proposed new article of [chapter 189](https://ecode360.com/34788310) with companion directions for chapter 209. the township clerk would assign final numbering. the first vote would authorize a street inventory and preliminary engineering. each traffic restriction, public expenditure and agreement requiring separate action must come back for that vote.
 
-[legislative index](/policy/bikeways/) · [local transportation plan](/policy/east-brunswick/transportation/)
+[technical schedule](/policy/bikeways/schedule/) · [legal review](/policy/bikeways/conflicts/) · [legislative index](/policy/bikeways/) · [local transportation plan](/policy/east-brunswick/transportation/)
 
 ## article i. jurisdiction and definitions
 

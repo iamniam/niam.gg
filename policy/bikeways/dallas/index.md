@@ -7,7 +7,7 @@ permalink: /policy/bikeways/dallas/
 
 i want the decision to build a protected crossing made while the street is still on a drawing board. this proposed addition to chapter 43 would make the city explain omissions before bids go out and give residents a legal route to add neighborhood amenities.
 
-[legislative index](/policy/bikeways/) · [texas companion](/policy/bikeways/texas/)
+[technical schedule](/policy/bikeways/schedule/) · [legal review](/policy/bikeways/conflicts/) · [legislative index](/policy/bikeways/) · [texas companion](/policy/bikeways/texas/)
 
 ## authority and limits
 

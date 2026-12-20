@@ -13,6 +13,11 @@ i want to follow a route from my front door through the hardest intersection, lo
 - [texas · safe connections act](/policy/bikeways/texas/) — municipal authority, funding, driveway duties and liability.
 - [east brunswick · connected streets ordinance](/policy/bikeways/east-brunswick/) — chapter 189, traffic orders, state highway approvals and a tices lane resolution.
 
+## design standards and authority
+
+- [technical schedule · 62 provisions](/policy/bikeways/schedule/) — route selection, widths, crossings, parking, inspections and repairs.
+- [what needs to change in law](/policy/bikeways/conflicts/) — federal requirements, state approvals and local code amendments.
+
 ## how to read these drafts
 
 i’ve proposed specific widths, deadlines and responsibilities so anyone can challenge the details. the numbers are my proposed local standards. each jurisdiction still needs to complete its legal and engineering review.

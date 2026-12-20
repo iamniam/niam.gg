@@ -7,7 +7,7 @@ permalink: /policy/bikeways/texas/
 
 i’d ask the legislature to settle who can reallocate street space, how to pay for a connection and what a driver must do at a crossing. dallas can begin work on city streets under existing authority while these changes are debated.
 
-[legislative index](/policy/bikeways/) · [dallas ordinance](/policy/bikeways/dallas/)
+[technical schedule](/policy/bikeways/schedule/) · [legal review](/policy/bikeways/conflicts/) · [legislative index](/policy/bikeways/) · [dallas ordinance](/policy/bikeways/dallas/)
 
 ## article 1. city streets
 
