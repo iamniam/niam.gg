@@ -196,3 +196,17 @@ nav { display: flex; gap: 7px 20px; flex-wrap: wrap; }
 .experience-row:last-child { border-bottom: 0; }
 .experience-row h2 { margin: 0 0 3px; font-size: 18px; line-height: 1.35; }
 .experience-row p { margin: 0; color: var(--muted); }
+
+.portfolio-links { margin-top: 12px; gap: 8px; }
+.portfolio-back { margin: 8px 0 20px; }
+.photo-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin: 16px 0;
+}
+.photo-grid a { display: block; }
+.photo-grid img { display: block; width: 100%; height: auto; }
+@media (max-width: 480px) {
+  .photo-grid { grid-template-columns: 1fr; }
+}

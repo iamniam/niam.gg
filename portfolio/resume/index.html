@@ -1,0 +1,19 @@
+---
+layout: default
+title: resume
+description: "niam dennegar’s work experience."
+permalink: /portfolio/resume/
+---
+<main class="interior">
+  <h1>resume</h1>
+  <p class="portfolio-back"><a href="{{ '/portfolio/' | relative_url }}">back to portfolio</a></p>
+  <div class="experience">
+    {% for role in site.data.experience %}
+    <article class="experience-row">
+      <h2>{{ role.title | escape }}</h2>
+      <p>{{ role.organization | escape }}{% if role.location %} · {{ role.location | escape }}{% endif %}</p>
+      <p class="date">{{ role.dates | escape }}</p>
+    </article>
+    {% endfor %}
+  </div>
+</main>

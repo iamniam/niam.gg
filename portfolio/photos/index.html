@@ -1,0 +1,19 @@
+---
+layout: default
+title: photos
+description: "selected east brunswick bear den sports photography from 2018."
+permalink: /portfolio/photos/
+---
+<main class="interior">
+  <h1>photos</h1>
+  <p class="portfolio-back"><a href="{{ '/portfolio/' | relative_url }}">back to portfolio</a></p>
+  <p>lacrosse and track &amp; field from the east brunswick bear den archive, 2018.</p>
+  <div class="photo-grid">
+    {% for photo in site.data.portfolio_photos %}
+    <a href="{{ photo.source | escape }}">
+      <img src="{{ photo.image | relative_url }}" alt="{{ photo.alt | escape }}" width="640" height="{{ photo.height }}" loading="lazy" decoding="async">
+    </a>
+    {% endfor %}
+  </div>
+  <p><a href="https://www.instagram.com/ebbdaav/">more photos on instagram</a></p>
+</main>

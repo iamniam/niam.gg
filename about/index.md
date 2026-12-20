@@ -20,7 +20,7 @@ in dallas, i think about those same questions from my e-bike. how easy is it to 
 
 i started ordinary inc. to make web products i’d want to use myself. i care about clear interfaces, privacy, accessibility, and making things that work well on the devices people already have. i share some of that work on [github](https://github.com/iamniam).
 
-my background includes live media production, audiovisual work, restaurant operations and shift leadership, and training with the u.s. navy. i learned how to keep a team informed when things change quickly and how much a good handoff matters. you can find the roles and dates in my [portfolio](/portfolio/).
+my background includes live media production, audiovisual work, restaurant operations and shift leadership, and training with the u.s. navy. i learned how to keep a team informed when things change quickly and how much a good handoff matters. you can find the roles and dates in my [resume](/portfolio/resume/).
 
 i publish longer arguments and site plans in [articles](/notes/) and keep shorter updates in [more posts](/posts/). faith is part of my life, and i’m grateful to god for the chance to keep learning and building.
 
