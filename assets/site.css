@@ -41,11 +41,6 @@ a:focus-visible { outline: 2px solid var(--link); outline-offset: 3px; }
   padding: 23px 0 0;
   border-bottom: 0;
 }
-.site-name {
-  font-size: 19px;
-  font-weight: bold;
-}
-.site-name, .site-name:visited { color: var(--text); }
 .site-menu {
   position: relative;
   flex: none;
