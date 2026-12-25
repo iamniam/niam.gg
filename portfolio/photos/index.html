@@ -11,7 +11,7 @@ permalink: /portfolio/photos/
     <h2 id="category-{{ category.name | slugify }}">{{ category.name | escape }}</h2>
     {% assign collections = category.items | group_by: 'collection' %}
     {% for collection in collections %}
-    <details class="photo-collection"{% if forloop.first %} open{% endif %}>
+    <details class="photo-collection">
       <summary>{{ collection.name | escape }} <span class="photo-count">({{ collection.items.size }})</span></summary>
       <div class="photo-grid">
         {% for photo in collection.items %}
