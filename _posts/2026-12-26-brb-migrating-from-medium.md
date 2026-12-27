@@ -18,5 +18,5 @@ brb migrating from [@medium](https://medium.com/)
   <video controls playsinline preload="metadata" width="910" height="512" style="display: block; max-width: 100%; height: auto;" aria-label="Writing and publishing an article on iOS" poster="/media/articles-on-ios.jpg" src="/media/articles-on-ios.mp4">
     <a href="/media/articles-on-ios.mp4">watch the video</a>
   </video>
-  <figcaption>video by <a href="https://x.com/singhai/status/2136260380812779717/video/1?LW=7StkNHsr25oQf1HbQqo&amp;s=46">Mridul Singhai</a></figcaption>
+  <figcaption>video by <a href="https://x.com/singhai/status/2136260380812779717?Ob=peOUmwRBN36axyQIugE&amp;s=46">Mridul Singhai</a></figcaption>
 </figure>
