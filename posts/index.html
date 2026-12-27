@@ -1,8 +1,23 @@
 ---
 layout: default
 title: more posts
-description: "short posts and updates on niam.gg, grouped by year."
+description: "short posts and updates on niam.gg, newest first."
 permalink: /posts/
 ---
 {% assign entries = site.posts | where_exp: 'post', "post.entry_type != 'article'" %}
-{% include blog-archive.html entries=entries %}
+<main class="post-feed" aria-label="{{ page.title | escape }}">
+  {% for post in entries %}
+  {% assign opening = post.content | split: '</p>' | first | strip_html | strip %}
+  <article aria-label="{{ post.title | escape }}">
+    <a class="date" href="{{ post.url | relative_url }}" aria-label="{{ post.date | date: '%b %-d, %Y' | downcase }} — {{ post.title | escape }}">
+      <time datetime="{{ post.date | date: '%Y-%m-%d' }}">{{ post.date | date: '%b %-d, %Y' | downcase }}</time>
+    </a>
+    {% unless opening == post.title %}
+    <h2>{{ post.title | escape }}</h2>
+    {% endunless %}
+    <div class="post-body">{{ post.content }}</div>
+  </article>
+  {% else %}
+  <p class="empty">no posts published yet.</p>
+  {% endfor %}
+</main>

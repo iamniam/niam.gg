@@ -44,7 +44,8 @@ description: "niam dennegar's personal homepage. building in public."
 
   <section class="section" id="notes" aria-labelledby="blog-heading">
     <h2 id="blog-heading">blog</h2>
-    {% for post in site.posts limit: 3 %}
+    {% assign articles = site.posts | where: 'entry_type', 'article' %}
+    {% for post in articles limit: 3 %}
     <article class="note">
       <time class="date" datetime="{{ post.date | date: '%Y-%m-%d' }}">{{ post.date | date: '%b %-d, %Y' | downcase }}</time>
       <h3><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h3>
