@@ -1,0 +1,22 @@
+---
+entry_type: post
+title: "brb migrating from @medium"
+date: 2026-12-26
+published: true
+excerpt: "writing articles on iOS"
+description: "brb migrating from @medium"
+---
+
+brb migrating from [@medium](https://medium.com/)
+
+<blockquote style="margin: 0 0 18px; padding-left: 1em; border-left: 2px solid var(--rule);">
+  <p>You can now write 𝕏 Articles from your phone on iOS.<br>Available for all users.</p>
+  <footer>— Jonah Katz (@dinkin_flickaa)</footer>
+</blockquote>
+
+<figure style="margin: 0;">
+  <video controls playsinline preload="metadata" width="910" height="512" style="display: block; max-width: 100%; height: auto;" aria-label="Writing and publishing an article on iOS" poster="/media/articles-on-ios.jpg" src="/media/articles-on-ios.mp4">
+    <a href="/media/articles-on-ios.mp4">watch the video</a>
+  </video>
+  <figcaption>video by Mridul Singhai</figcaption>
+</figure>
