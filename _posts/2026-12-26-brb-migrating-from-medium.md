@@ -11,7 +11,7 @@ brb migrating from [@medium](https://medium.com/)
 
 <blockquote style="margin: 0 0 18px; padding-left: 1em; border-left: 2px solid var(--rule);">
   <p>You can now write 𝕏 Articles from your phone on iOS.<br>Available for all users.</p>
-  <footer>— Jonah Katz (@dinkin_flickaa)</footer>
+  <footer>— Jonah Katz (<a href="https://x.com/dinkin_flickaa">@dinkin_flickaa</a>)</footer>
 </blockquote>
 
 <figure style="margin: 0;">
