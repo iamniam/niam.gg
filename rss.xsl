@@ -33,13 +33,15 @@
             <xsl:when test="channel/item">
               <xsl:for-each select="channel/item">
                 <article>
-                  <small class="muted"><xsl:value-of select="pubDate"/></small>
-                  <h2>
-                    <a>
-                      <xsl:attribute name="href"><xsl:value-of select="link"/></xsl:attribute>
-                      <xsl:value-of select="title"/>
-                    </a>
-                  </h2>
+                  <xsl:choose>
+                    <xsl:when test="normalize-space(title)">
+                      <small class="muted"><xsl:value-of select="pubDate"/></small>
+                      <h2><a href="{link}"><xsl:value-of select="title"/></a></h2>
+                    </xsl:when>
+                    <xsl:otherwise>
+                      <small><a class="muted" href="{link}"><xsl:value-of select="pubDate"/></a></small>
+                    </xsl:otherwise>
+                  </xsl:choose>
                   <div class="post-body"><xsl:value-of select="description" disable-output-escaping="yes"/></div>
                 </article>
               </xsl:for-each>

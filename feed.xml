@@ -12,7 +12,9 @@ layout: null
     <atom:link href="{{ '/feed.xml' | absolute_url }}" rel="self" type="application/rss+xml" />
     {% for post in site.posts limit: 20 %}
     <item>
+      {% if post.entry_type == 'article' %}
       <title>{{ post.title | xml_escape }}</title>
+      {% endif %}
       <link>{{ post.url | absolute_url }}</link>
       <guid isPermaLink="true">{{ post.url | absolute_url }}</guid>
       <pubDate>{{ post.date | date_to_rfc822 }}</pubDate>
