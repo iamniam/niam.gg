@@ -222,6 +222,18 @@ nav { display: flex; gap: 7px 20px; flex-wrap: wrap; }
   outline-offset: 3px;
 }
 
+.rss-feed { max-width: 808px; margin: 0 auto; padding: 28px 24px 35px; }
+.rss-feed .intro { margin: 0 0 18px; }
+.rss-feed .muted, .rss-feed a.muted:visited { color: var(--muted); }
+.rss-feed article { border-top: 1px solid #ccc; padding: 20px 0; }
+.rss-feed h2 { font-size: 20px; margin: 4px 0 10px; }
+.rss-feed small { font-size: 13px; }
+.rss-feed .post-body { margin: 0; overflow-wrap: anywhere; }
+.rss-feed small + .post-body { margin-top: 10px; }
+.rss-feed .post-body p { margin: 0 0 12px; }
+.rss-feed video { display: block; max-width: 100%; height: auto; }
+.rss-feed .rss-footer { border-top: 1px solid #ccc; padding-top: 15px; }
+
 .archive-years { margin: 0 0 18px; }
 .archive-list { margin: 0; padding: 0; list-style: none; }
 .archive-list li {

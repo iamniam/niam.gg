@@ -8,25 +8,10 @@
         <meta charset="UTF-8"/>
         <meta name="viewport" content="width=device-width, initial-scale=1"/>
         <title>RSS</title>
-        <style>
-          body{margin:0;background:#fff;color:#111;font:16px/1.5 Georgia,"Times New Roman",Times,serif}
-          main{max-width:760px;margin:0 auto;padding:28px 24px 35px}
-          a{color:#0000ee;text-decoration:underline}
-          a:visited{color:#551a8b}
-          h2{font-size:20px;margin:4px 0 10px}
-          .muted, a.muted:visited{color:#555}
-          article{border-top:1px solid #ccc;padding:20px 0}
-          article p{margin:0 0 12px}
-          small{font-size:13px}
-          .intro{margin:0 0 18px}
-          article > small + .post-body{margin-top:10px}
-          .post-body{overflow-wrap:anywhere}
-          .post-body img{max-width:100%;height:auto}
-          .footer{border-top:1px solid #ccc;padding-top:15px}
-        </style>
+        <link rel="stylesheet" href="/assets/site.css?v=rss-1"/>
       </head>
       <body>
-        <main>
+        <main class="rss-feed">
           <p class="intro">a little web blog.</p>
           <p>to follow along, add <a href="feed.xml">https://niam.gg/feed.xml</a> to an rss reader.</p>
           <p><a href="index.html">homepage</a></p>
@@ -49,8 +34,9 @@
             </xsl:when>
             <xsl:otherwise><p>no posts published yet.</p></xsl:otherwise>
           </xsl:choose>
-          <p class="footer"><small>© 2026 Ordinary Inc.</small></p>
+          <p class="rss-footer"><small>© 2026 Ordinary Inc.</small></p>
         </main>
+        <script src="/assets/post-preview.js?v=2"></script>
       </body>
     </html>
   </xsl:template>

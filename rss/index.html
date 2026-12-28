@@ -1,0 +1,36 @@
+---
+layout: null
+permalink: /rss/
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>RSS</title>
+    <link rel="alternate" type="application/rss+xml" title="{{ site.data.profile.name | escape }} — rss" href="{{ '/feed.xml' | absolute_url }}">
+    <link rel="stylesheet" href="{{ '/assets/site.css' | relative_url }}?v=rss-1">
+  </head>
+  <body>
+    <main class="rss-feed">
+      <p class="intro">a little web blog.</p>
+      <p>to follow along, add <a href="{{ '/feed.xml' | relative_url }}">{{ '/feed.xml' | absolute_url }}</a> to an rss reader.</p>
+      <p><a href="{{ '/' | relative_url }}">homepage</a></p>
+      {% for post in site.posts limit: 20 %}
+        <article>
+          {% if post.entry_type == 'article' %}
+            <small class="muted">{{ post.date | date_to_rfc822 }}</small>
+            <h2><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h2>
+          {% else %}
+            <small><a class="muted" href="{{ post.url | relative_url }}">{{ post.date | date_to_rfc822 }}</a></small>
+          {% endif %}
+          <div class="post-body"{% if post.feed_preview_end %} data-preview-end="{{ post.feed_preview_end | escape }}"{% endif %}>{{ post.content }}</div>
+        </article>
+      {% else %}
+        <p>no posts published yet.</p>
+      {% endfor %}
+      <p class="rss-footer"><small>© 2026 Ordinary Inc.</small></p>
+    </main>
+    <script src="{{ '/assets/post-preview.js' | relative_url }}?v=2"></script>
+  </body>
+</html>
