@@ -1,0 +1,70 @@
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Set up Ruby
+        uses: ruby/setup-ruby@34b365e1e32b15356c6b9ac5c747c8bcfc9ffd5b # v1.353.0
+        with:
+          ruby-version: "3.3"
+
+      - name: Install Jekyll
+        run: gem install jekyll --no-document
+
+      - name: Build site
+        run: jekyll build --destination _site
+
+      - name: Validate XML
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq libxml2-utils
+          xmllint --noout rss.xsl
+          xmllint --noout _site/rss.xsl
+          xmllint --noout _site/feed.xml
+
+      - name: Sanity-check feed output
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import xml.etree.ElementTree as ET
+
+          feed_src = Path("feed.xml").read_text()
+          xsl_src = Path("rss.xsl").read_text()
+          site_feed = Path("_site/feed.xml").read_text()
+
+          assert "markdownify" not in feed_src, "feed.xml should not re-render post.content with markdownify"
+          assert 'href="/"' in xsl_src, "rss.xsl homepage link should point to /"
+          assert 'href="index.html"' not in xsl_src, "rss.xsl should not link to index.html"
+          assert Path("_site/index.html").is_file(), "Jekyll build did not produce index.html"
+          assert Path("_site/rss/index.html").is_file(), "Jekyll build did not produce /rss/"
+
+          root = ET.parse("_site/feed.xml").getroot()
+          channel = root.find("channel")
+          assert channel is not None, "feed.xml is missing channel"
+          items = channel.findall("item")
+          assert items, "feed.xml has no items"
+
+          for item in items:
+              for field in ("link", "guid", "pubDate", "description"):
+                  value = (item.findtext(field) or "").strip()
+                  assert value, f"feed item missing {field}"
+              description = item.findtext("description") or ""
+              assert "&lt;" not in description, "feed description is double-escaped"
+
+          assert "&lt;p&gt;" in site_feed, "serialized feed.xml should escape HTML in descriptions"
+          print(f"validated {len(items)} feed items")
+          PY

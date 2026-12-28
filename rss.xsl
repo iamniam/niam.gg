@@ -14,7 +14,7 @@
         <main class="rss-feed">
           <p class="intro">a little web blog.</p>
           <p>to follow along, add <a href="feed.xml">https://niam.gg/feed.xml</a> to an rss reader.</p>
-          <p><a href="index.html">homepage</a></p>
+          <p><a href="/">homepage</a></p>
           <xsl:choose>
             <xsl:when test="channel/item">
               <xsl:for-each select="channel/item">
@@ -36,6 +36,27 @@
           </xsl:choose>
           <p class="rss-footer"><small>© 2026 Ordinary Inc.</small></p>
         </main>
+        <script>
+          <![CDATA[
+          // Firefox ignores disable-output-escaping, so HTML can arrive as text.
+          (function () {
+            document.querySelectorAll('.rss-feed .post-body').forEach(function (body) {
+              if (body.childElementCount || !/<\/?[a-zA-Z]/.test(body.textContent)) return;
+              var parsed = new DOMParser().parseFromString(body.textContent, 'text/html');
+              body.textContent = '';
+              while (parsed.body.firstChild) body.appendChild(parsed.body.firstChild);
+              body.querySelectorAll('script').forEach(function (oldScript) {
+                var script = document.createElement('script');
+                Array.prototype.forEach.call(oldScript.attributes, function (attr) {
+                  script.setAttribute(attr.name, attr.value);
+                });
+                script.textContent = oldScript.textContent;
+                oldScript.replaceWith(script);
+              });
+            });
+          })();
+          ]]>
+        </script>
         <script src="/assets/post-preview.js?v=2"></script>
       </body>
     </html>
