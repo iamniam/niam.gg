@@ -1,7 +1,7 @@
 ---
 entry_type: post
 title: "mckinney to dallas in 1947"
-date: 2026-12-27
+date: 2026-12-28
 published: true
 description: "in 1947, you could catch a direct interurban train from McKinney at 6:56 AM and arrive in Dallas at 8:15 AM."
 ---

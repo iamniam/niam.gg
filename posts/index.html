@@ -11,9 +11,10 @@ permalink: /posts/
     <a class="date" href="{{ post.url | relative_url }}" aria-label="{{ post.date | date: '%b %-d, %Y' | downcase }} — {{ post.title | escape }}">
       <time datetime="{{ post.date | date: '%Y-%m-%d' }}">{{ post.date | date: '%b %-d, %Y' | downcase }}</time>
     </a>
-    <div class="post-body">{{ post.content }}</div>
+    <div class="post-body"{% if post.feed_preview_end %} data-preview-end="{{ post.feed_preview_end | escape }}"{% endif %}>{{ post.content }}</div>
   </article>
   {% else %}
   <p class="empty">no posts published yet.</p>
   {% endfor %}
 </main>
+<script src="{{ '/assets/post-preview.js' | relative_url }}" defer></script>

@@ -190,6 +190,37 @@ nav { display: flex; gap: 7px 20px; flex-wrap: wrap; }
 .post-feed .post-body { margin: 4px 0 0; overflow-wrap: anywhere; }
 .post-feed .post-body p { margin-bottom: 12px; }
 .post-feed video { display: block; max-width: 100%; height: auto; }
+.post-more, .post-less {
+  cursor: pointer;
+  font: inherit;
+  border: 0;
+}
+.post-more {
+  background: transparent;
+  color: var(--link);
+  padding: 6px 2px;
+  margin: -6px -2px;
+  text-decoration: underline;
+  white-space: nowrap;
+}
+.post-more:hover { color: #c00; }
+.post-less {
+  position: sticky;
+  bottom: calc(16px + env(safe-area-inset-bottom, 0px));
+  display: block;
+  margin: 0 auto 16px;
+  padding: 8px 18px;
+  min-height: 44px;
+  border-radius: 999px;
+  background: var(--text);
+  color: var(--background);
+  font-size: 15px;
+  box-shadow: 0 2px 8px #0002;
+}
+.post-more:focus-visible, .post-less:focus-visible {
+  outline: 2px solid var(--link);
+  outline-offset: 3px;
+}
 
 .archive-years { margin: 0 0 18px; }
 .archive-list { margin: 0; padding: 0; list-style: none; }

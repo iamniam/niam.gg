@@ -1,8 +1,9 @@
 ---
 entry_type: post
 title: "sucrose, white rice and the glycemic index"
-date: 2026-12-27
+date: 2026-12-28
 published: true
+feed_preview_end: "however, what makes this"
 description: "Clavicular sent me down another research rabbit hole lol."
 ---
 
@@ -30,5 +31,5 @@ there’s considerably more to nutritional optimization than minimizing the glyc
   <p>I have some girls I know who are hard gainers and complain that they have trouble putting on weight. I always recommend they just chug a few hundred grams of white sugar.</p>
   <p>Its actually lower on the glycemic index than white rice (common chicken and rice cope).</p>
   <p>Good method (only if skinny so not you).</p>
-  <footer>— Clavicular (<a href="https://x.com/clavicular">@clavicular</a>)</footer>
+  <footer>— Clavicular (<a href="https://x.com/clavicular/status/2137378473639280988?2A=nRDLlJd_zY2sLtjnnbY&amp;s=46">@clavicular</a>)</footer>
 </blockquote>
