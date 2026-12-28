@@ -14,11 +14,12 @@
           a{color:#0000ee;text-decoration:underline}
           a:visited{color:#551a8b}
           h2{font-size:20px;margin:4px 0 10px}
-          .muted{color:#555}
+          .muted, a.muted:visited{color:#555}
           article{border-top:1px solid #ccc;padding:20px 0}
           article p{margin:0 0 12px}
           small{font-size:13px}
           .intro{margin:0 0 18px}
+          article > small + .post-body{margin-top:10px}
           .post-body{overflow-wrap:anywhere}
           .post-body img{max-width:100%;height:auto}
           .footer{border-top:1px solid #ccc;padding-top:15px}
