@@ -1,4 +1,4 @@
-// Feed views only. Direct links, feed readers and no-script visitors get the full text.
+// Long quoted posts collapse in web views. RSS readers and no-script visitors get the full text.
 (() => {
   const shortPostLimit = 280;
   const previewLength = 250;
@@ -6,13 +6,13 @@
   const textOf = el => el.textContent.trim().replace(/\s+/g, ' ');
 
   function collapse(body, index) {
-    // Only articles have a title above their body in either RSS view.
+    // Preserve the existing article previews in RSS views.
     const article = body.previousElementSibling?.matches('h2');
     const blocks = Array.from(body.children);
     const writing = blocks.filter(el => !el.matches(attachment) && textOf(el));
     const text = writing.map(textOf).join(' ');
     const length = Array.from(text).length;
-    if (!article && length <= shortPostLimit) return;
+    if (!article && (length <= shortPostLimit || !body.querySelector('blockquote'))) return;
 
     // Preserve complete opening paragraphs and their links. Stop at a word boundary.
     const marker = body.dataset.previewEnd;
@@ -91,5 +91,5 @@
     });
   }
 
-  document.querySelectorAll('.post-feed .post-body, .rss-feed .post-body').forEach(collapse);
+  document.querySelectorAll('.post-feed .post-body, .post-permalink .post-body, .rss-feed .post-body').forEach(collapse);
 })();
