@@ -57,7 +57,7 @@
           })();
           ]]>
         </script>
-        <script src="/assets/post-preview.js?v=2"></script>
+        <script src="/assets/post-preview.js?v=3"></script>
       </body>
     </html>
   </xsl:template>

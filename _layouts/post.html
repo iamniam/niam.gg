@@ -1,12 +1,15 @@
 ---
 layout: default
 ---
-<main>
+<main{% if page.entry_type != 'article' %} class="post-permalink"{% endif %}>
   <article{% if page.entry_type == "article" %} aria-labelledby="article-title"{% else %} aria-label="{{ page.title | escape }}"{% endif %}>
     <p class="date post-date"><time datetime="{{ page.date | date: '%Y-%m-%d' }}">{{ page.date | date: '%b %-d, %Y' | downcase }}</time></p>
     {% if page.entry_type == "article" %}
     <h1 id="article-title">{{ page.title | escape }}</h1>
     {% endif %}
-    <div class="post-body">{{ content }}</div>
+    <div class="post-body"{% if page.feed_preview_end %} data-preview-end="{{ page.feed_preview_end | escape }}"{% endif %}>{{ content }}</div>
   </article>
 </main>
+{% if page.entry_type != 'article' %}
+<script src="{{ '/assets/post-preview.js' | relative_url }}?v=3" defer></script>
+{% endif %}
