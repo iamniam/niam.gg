@@ -4,8 +4,8 @@ title: photos
 description: "selected photography from the east brunswick bear den archive."
 permalink: /portfolio/photos/
 ---
-<link rel="stylesheet" href="{{ '/assets/photo-carousel.css' | relative_url }}?v=1">
-<script src="{{ '/assets/photo-carousel.js' | relative_url }}?v=1" defer></script>
+<link rel="stylesheet" href="{{ '/assets/photo-carousel.css' | relative_url }}?v=2">
+<script src="{{ '/assets/photo-carousel.js' | relative_url }}?v=2" defer></script>
 <main class="interior" aria-label="{{ page.title | escape }}">
   {% assign categories = site.data.portfolio_photos | group_by: 'category' %}
   {% for category in categories %}
@@ -15,30 +15,20 @@ permalink: /portfolio/photos/
     {% for collection in collections %}
     <details class="photo-collection">
       <summary>{{ collection.name | escape }} <span class="photo-count">({{ collection.items.size }})</span></summary>
-      <div class="photo-grid">
+      <div class="photo-carousel-row" role="region" aria-label="{{ collection.name | escape }} photos" tabindex="0">
         {% for photo in collection.items %}
         <a href="{{ photo.image | relative_url }}">
           <img src="{{ photo.image | relative_url }}" alt="{{ photo.alt | escape }}" width="{{ photo.width | default: 640 }}" height="{{ photo.height }}" loading="lazy" decoding="async">
         </a>
         {% endfor %}
       </div>
+      <div class="photo-carousel-controls" hidden>
+        <button type="button" class="photo-carousel-prev" aria-label="previous photos">←</button>
+        <span>swipe left or right</span>
+        <button type="button" class="photo-carousel-next" aria-label="next photos">→</button>
+      </div>
     </details>
     {% endfor %}
   </section>
   {% endfor %}
-  <dialog class="photo-carousel" id="photo-carousel" aria-labelledby="photo-carousel-title">
-    <header class="photo-carousel-header">
-      <h2 id="photo-carousel-title">photos</h2>
-      <button type="button" class="photo-carousel-close" aria-label="close photo carousel" autofocus>close</button>
-    </header>
-    <div class="photo-carousel-track" tabindex="0" aria-label="photos; swipe or scroll vertically"></div>
-    <footer class="photo-carousel-controls">
-      <button type="button" class="photo-carousel-prev" aria-label="previous photo">↑</button>
-      <div class="photo-carousel-status">
-        <span class="photo-carousel-count" role="status"></span>
-        <span class="photo-carousel-hint">swipe or scroll vertically</span>
-      </div>
-      <button type="button" class="photo-carousel-next" aria-label="next photo">↓</button>
-    </footer>
-  </dialog>
 </main>
