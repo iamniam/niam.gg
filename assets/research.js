@@ -13,6 +13,60 @@
     Array.from(note.querySelectorAll('p a'), link => link.hostname).join(' ')));
   let visible = notes;
 
+  // Use the stable fragment for each note, even when filters are active.
+  function shareLink(note) {
+    const url = new URL(location.href);
+    url.search = '';
+    url.hash = note.id;
+    return url.href;
+  }
+
+  function addShare(note) {
+    const subject = note.querySelector('summary .subject');
+    const title = note.querySelector('summary strong')?.textContent.trim();
+    if (!subject || !note.id || !title) return;
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.className = 'note-share';
+    button.title = 'share note';
+    button.setAttribute('aria-label', 'share note: ' + title);
+    button.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 16V3m-4 4 4-4 4 4M8 10H5a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7a2 2 0 0 0-2-2h-3"/></svg>';
+    const status = document.createElement('span');
+    status.className = 'note-share-status';
+    status.setAttribute('role', 'status');
+    let feedbackTimer;
+    function feedback(text) {
+      clearTimeout(feedbackTimer);
+      status.textContent = text;
+      feedbackTimer = setTimeout(() => { status.textContent = ''; }, 2400);
+    }
+    button.addEventListener('click', async event => {
+      // Do not toggle the disclosure when selecting its share control.
+      event.preventDefault();
+      event.stopPropagation();
+      if (!note.open) return;
+      const url = shareLink(note);
+      if (navigator.share) {
+        try {
+          await navigator.share({ title, url });
+          return;
+        } catch (error) {
+          if (error.name === 'AbortError') return;
+        }
+      }
+      try {
+        await navigator.clipboard.writeText(url);
+        feedback('copied');
+      } catch {
+        window.prompt('copy link to this note:', url);
+      }
+    });
+    subject.append(button, status);
+  }
+
+  notes.forEach(addShare);
+
+
   function updateToggle() {
     toggle.hidden = !visible.length;
     toggle.textContent = visible.every(note => note.open) ? 'collapse all' : 'expand all';
