@@ -54,7 +54,9 @@
   content: "+";
   position: absolute;
   top: 14px;
-  right: 4px;
+  right: 0;
+  width: 22px;
+  text-align: center;
   font-size: 22px;
 }
 .research details[open] summary::after { content: "−"; }
@@ -71,18 +73,30 @@
 
 /* The icon belongs to the open note, not its collapsed preview. */
 .research .note-share, .research .note-share-status { display: none; }
+.research details[open] summary { padding-right: 34px; }
 .research details[open] .note-share {
+  position: absolute;
+  top: 38px;
+  right: -11px;
   display: inline-flex;
   align-items: center;
   justify-content: center;
   width: 44px;
   min-height: 44px;
-  margin: -8px 0 -8px 3px;
-  vertical-align: middle;
+  margin: 0;
   color: var(--muted);
   text-decoration: none;
   border-radius: 4px;
 }
 .research .note-share svg { width: 18px; height: 18px; pointer-events: none; }
 .research .note-share:hover, .research .note-share:focus-visible { color: var(--link); }
-.research details[open] .note-share-status { display: inline; font-size: 13px; }
+.research details[open] .note-share-status {
+  position: absolute;
+  top: 78px;
+  right: -11px;
+  width: 44px;
+  text-align: center;
+  display: block;
+  font-size: 11px;
+  pointer-events: none;
+}
