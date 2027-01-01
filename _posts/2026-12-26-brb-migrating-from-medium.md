@@ -10,8 +10,8 @@ description: "brb migrating from @medium"
 brb migrating from [@medium](https://medium.com/)
 
 <blockquote style="margin: 0 0 18px; padding-left: 1em; border-left: 2px solid var(--rule);">
+  <footer style="margin: 0 0 12px;">— Jonah Katz (<a href="https://x.com/dinkin_flickaa/status/2136261241848963156?9W=6EFoXNg0yUfM63UblAc&amp;s=46">@dinkin_flickaa</a>)</footer>
   <p>You can now write 𝕏 Articles from your phone on iOS.<br>Available for all users.</p>
-  <footer>— Jonah Katz (<a href="https://x.com/dinkin_flickaa/status/2136261241848963156?9W=6EFoXNg0yUfM63UblAc&amp;s=46">@dinkin_flickaa</a>)</footer>
 </blockquote>
 
 <figure style="margin: 0;">

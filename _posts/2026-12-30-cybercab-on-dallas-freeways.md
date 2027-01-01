@@ -13,6 +13,7 @@ having it be able to utilize US-75, SH-121, SRT, SH-114, SH-26, LBJ, Woodall Rod
 this would turn my current 45 min work trip into a 15 minute commute.
 
 <blockquote style="margin: 0 0 18px; padding-left: 1em; border-left: 2px solid var(--rule);">
+  <footer style="margin: 0 0 12px;">— Robotaxi Radar (<a href="https://x.com/robotaxiradar/status/2138328009593798963">@RobotaxiRadar</a>)</footer>
   <p>Cybercab spotted highway testing just ~1 mile outside Tesla's Dallas geofence 🚕👀</p>
   <p>3 Cybercab sightings around Dallas in 3 days, and all of them were outside the geofence:</p>
   <p>📍 Monday: Far north Plano<br>
@@ -25,5 +26,4 @@ this would turn my current 45 min work trip into a 15 minute commute.
     <source src="{{ '/assets/videos/cybercab-on-dallas-freeways.mp4' | absolute_url }}" type="video/mp4">
     <a href="https://x.com/robotaxiradar/status/2138328009593798963">watch the video on 𝕏</a>
   </video>
-  <footer>— Robotaxi Radar (<a href="https://x.com/robotaxiradar/status/2138328009593798963">@RobotaxiRadar</a>)</footer>
 </blockquote>

@@ -28,8 +28,8 @@ personally, however, i’d much rather accomplish that through a calorie-dense s
 there’s considerably more to nutritional optimization than minimizing the glycemic index of an individual carbohydrate source.
 
 <blockquote style="margin: 0 0 18px; padding-left: 1em; border-left: 2px solid var(--rule);">
+  <footer style="margin: 0 0 12px;">— Clavicular (<a href="https://x.com/clavicular/status/2137378473639280988?2A=nRDLlJd_zY2sLtjnnbY&amp;s=46">@clavicular</a>)</footer>
   <p>I have some girls I know who are hard gainers and complain that they have trouble putting on weight. I always recommend they just chug a few hundred grams of white sugar.</p>
   <p>Its actually lower on the glycemic index than white rice (common chicken and rice cope).</p>
   <p>Good method (only if skinny so not you).</p>
-  <footer>— Clavicular (<a href="https://x.com/clavicular/status/2137378473639280988?2A=nRDLlJd_zY2sLtjnnbY&amp;s=46">@clavicular</a>)</footer>
 </blockquote>
